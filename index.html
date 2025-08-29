@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Regras CSS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1 id="h1">Cascata, Especificidade, Display e Box-sizing</h1>
+    </header>
+
+    <main>
+        <div>
+            <h2>Como funciona a regra da cascata no CSS?</h2>
+                <p>A regra da cascata no CSS serve para decidir qual estilo será utilizado quando existem várias regras para o mesmo elemento. O navegador leva em conta a especificidade e a ordem em que as regras aparecem no código. Se caso houver duas regras iguais, a última é a que prevalece.</p>
+
+            <h2>O que é especificidade e qual a diferença entre a especificidade do seletor pela tag, seletor pela classe e seletor pelo id.</h2>
+                <p>A especificidade é a "força" de um seletor, ou seja, quem ganha quando duas ou mais regras tentam aplicar estilos no mesmo elemento.</p>
+
+                    <ul>
+                        <li>
+                            <p><strong>Seletor pela tag:</strong> tem a menor força, porque atinge muitos elementos de uma vez.</p>
+                        </li>
+
+                        <li>
+                            <p><strong>Seletor pela classe:</strong> é mais específico que a tag, já que pode identificar um grupo menor de elementos.</p>
+                        </li>
+
+                        <li>
+                            <p><strong>Seletor pelo id:</strong> é ainda mais específico, pois normalmente identifica um único elemento na página.</p>
+                        </li>
+                    </ul>
+
+            <h2>Explique a combinação de seletores, mostrando a combinação com espaço .primeiro h1, a combinação de filho .primeira > h1, a combinação de soma .primeira h1 + h1.</h2>
+                <ul>
+                    <li>
+                        <p><strong>Combinação com espaço:</strong> ele aplica o estilo a todos os h1 que estiverem dentro de um elemento com a classe, não importa se o h1 é filho, neto ou bisneto.</p>
+                    </li>
+
+                    <li>
+                        <p><strong>Combinação de filho:</strong> o estilo só vale para os h1 que são filhos diretos do elemento. Se o h1 estiver dentro de outra div ou section, não será afetado.</p>
+                    </li>
+
+                    <li>
+                        <p><strong>Combinação de soma:</strong> ele aplica o estilo ao h1 que vem logo depois de outro h1.</p>
+                    </li>
+                </ul>
+
+            <h2>Explique o funcionamento das pseudo-classes: first-child, last-child, nth-child, nth-of-type</h2>
+                <ul>
+                    <li>
+                        <p><strong>:first-child:</strong> seleciona o primeiro filho de um elemento pai.</p>
+                    </li>
+
+                    <li>
+                        <p><strong>:last-child:</strong> seleciona o último filho de um elemento pai.</p>
+                    </li>
+
+                    <li>
+                        <p><strong>:nth-child:</strong> permite escolher filhos de acordo com a posição dentro do pai, usando um número.</p>
+                    </li>
+                </ul>
+        
+            <h2>Explique as diferenças entre display inline e display block, inclusive as propriedades que podem ser aplicadas a um que não se aplicam ao outro.</h2>
+                <ul>
+                    <li>
+                        <p><strong>Display Block:</strong> o elemento ocupa toda a largura disponível, sempre começa em nova linha e aceita width, height, margin e padding em todas as direções. Ex:<strong> div, p, h1</strong></p>
+                    </li>
+
+                     <li>
+                        <p><strong>Display Inline:</strong> o elemento ocupa só o espaço do conteúdo, fica na mesma linha de outros elementos e não aceita width nem height. Margin e padding funcionam apenas nas laterais. Ex:<strong> a, strong</strong></p>
+                    </li>
+                </ul>
+
+            <h2>Quais elementos são por padrão display block?</h2>
+                <p>div, p, h1 até h6, header, main, section, ul, ol, li</p>
+
+            <h2>Quais Elementos são por padrão display inline?</h2>
+                <p>a, strong, img, button</p>
+
+
+            <h2>Explique a serventia das propriedades margin, padding e border e TODAS as opções possíveis de shorthand</h2>
+                <ul>
+                    <li>
+                        <p><strong>Margin:</strong> controla a distância externa do clemento em relação a outros elementos(espaço fora da "caixa").</p>
+                    </li>
+
+                    <li>
+                        <p><strong>Padding:</strong> controla a distância interna do conteúdo até a borda do elemento(espaço fora da "caixa").</p>
+                    </li>
+
+                    <li>
+                        <p><strong>Border:</strong> define a borda do elemento, podendo controlar largura, estilo e cor.</p>
+                    </li>
+                </ul>
+
+                <h3>Shorthand</h3>
+
+                    <li>
+                        <p><strong>1 valor:</strong> aplica para todos os lados.</p>
+                    </li>
+
+                    <li>
+                        <p><strong>2 valores:</strong> primeiro valor = vertical, segundo valor = horizontal.</p>
+                    </li>
+
+                    <li>
+                        <p><strong>3 valores:</strong> primeiro = topo, segundo = horizontal, terceiro = baixo.</p>
+                    </li>
+
+                    <li>
+                        <p><strong>4 valores:</strong> seguem ordem topo, direita, baixo, esquerda.</p>
+                    </li>
+
+            <h2>Mostre a utilização da propriedade box-sizing: border-box</h2>
+                <p> Quando usamos box-sizing: border-box, o valor de width e height já inclui o padding e a border. Isso significa que o elemento não aumenta de tamanho quando aplicamos espaçamentos ou bordas.</p>
+
+                <nav>
+                    <ul>
+                        <li>
+                            <a href="#h1">Voltar para o começo</a>
+                        </li>
+                    </ul>
+                </nav>
+        </div>
+    </main>
+    
+</body>
+</html>
